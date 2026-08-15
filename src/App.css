@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+* {
+    padding: 0;
+    margin: 0;
+    /* color: white; */
+    font-family: sans-serif;
+}
+
+#root {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background-color: #001;
+}
+
+#root div:first-child {
+    transition: 0.75s;
+}
+
+#root .menu li {
+    display: block;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    cursor: pointer;
+}
+
+#root .menu li:hover {
+    background-color: #ffffff55;
+}
+
+#root .menu li.profile {
+    gap: 1rem;
+}
+
+#root .menu li.profile div:first-child {
+    border: 0.3rem solid rgba(232, 200, 157, 0.3);
+}
+
+#root .menu li.log-out {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+#root .menu li.log-out:hover {
+    background-color: #a00;
+}
+
+#root .menu li .icon {
+    font-size: 2.1rem;
+    color: rgb(232, 199, 157);
+}
+
+/* Start Content */
+#root .content {
+    width: 100%;
+}
+
+#root .content .title-info {
+    background-color: #0481ff;
+    padding: 0.6rem;
+    margin: 0.6rem 0;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#root .content .data-info .box {
+    height: 165px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #123;
+}
+
+#root .content .data-info .box:hover {
+    background-color: #ffffff55;
+}
+
+#root .content .data-info .box .data {
+    text-align: center;
+}
+
+#root .content .data-info .box .data span,
+#root .content .data-info .box .data p {
+    font-size: 30px;
+}
+
+#root table {
+    border-spacing: 9px;
+}
+
+#root .content table td,
+#root .content table th {
+    height: 40px;
+    border-radius: 8px;
+    background-color: #123;
+}
+
+#root .content table th {
+    background-color: #0080ff;
+}
+
+#root .content table td:hover {
+    background-color: #ffffff55;
+}
+
+#root .content table .price,
+#root .content table .count {
+    padding: 6px;
+    border-radius: 6px;
+}
+
+#root .content table tbody tr {
+    margin-bottom: 1rem;
+}
+
+#root .content table .price {
+    background-color: green;
+}
+
+#root .content table .count {
+    background-color: gold;
+    color: black;
+}
